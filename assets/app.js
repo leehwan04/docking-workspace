@@ -34,6 +34,7 @@
   }); });
   document.addEventListener("keydown", function (e) { if (e.key === "Escape" && sheet.classList.contains("is-open")) { setSheet(false); openBtn.focus(); } });
   document.addEventListener("click", function (e) { if (sheet.classList.contains("is-open") && !e.target.closest(".nav")) setSheet(false); });
+  $("#scrim").addEventListener("click", function () { setSheet(false); });
 
   /* ---------- plans ---------- */
   var PLANS = {
@@ -276,8 +277,11 @@
     target.focus({ preventScroll: true });
   }
 
-  function resetTour(planParam) {
-    tour = { step: 1, name: "", phone: "", size: "", plan: "", date: "", time: "" };
+  var EVENTS = { "year-end-networking": "연말 네트워킹 데이", "tax-seminar": "스타트업 세무 기초 세미나", "demo-day": "입주사 데모데이" };
+  function resetTour(planParam, eventParam) {
+    tour = { step: 1, name: "", phone: "", size: "", plan: "", date: "", time: "", event: EVENTS[eventParam] || "" };
+    $("#tourEvent").textContent = tour.event ? "신청 행사: " + tour.event : "";
+    $("#tourFrom").hidden = !tour.event;
     if (planParam) {
       if (TOUR_PLANS.indexOf(planParam) >= 0) tour.plan = planParam;
       else if (DEFAULTS[planParam]) tour.plan = DEFAULTS[planParam];
@@ -356,6 +360,7 @@
     var max = rail.scrollWidth - rail.clientWidth - 2;
     railPrev.disabled = rail.scrollLeft <= 2;
     railNext.disabled = rail.scrollLeft >= max;
+    $("#railWrap").classList.toggle("is-end", rail.scrollLeft >= max);
   }
   function railStep(d) {
     var c = rail.querySelector(".x-card");
@@ -414,7 +419,7 @@
       else if (plan && findPlan(plan)) selectGroup(findPlan(plan).group, plan);
       else { renderPlans(); calc(); }
     }
-    if (r.path === "/tour") resetTour(plan);
+    if (r.path === "/tour") resetTour(plan, r.params.get("event"));
     if (r.path === "/benefits") renderDday();
     homeRoute(r.path === "/");
     $("#ctaBar").hidden = r.path !== "/pricing";

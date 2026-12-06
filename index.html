@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://docking-workspace.pages.dev/assets/img/dk-hero.jpg" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2308695f'/%3E%3Cpath d='M10 7v12h4.5a6 6 0 0 0 0-12z' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M7 24.5h18' stroke='%23a5ece2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
-<link rel="stylesheet" href="/assets/style.css?v=2d97b9df" />
+<link rel="stylesheet" href="/assets/style.css?v=c90cb039" />
 </head>
 <body>
 <a class="x-skip" href="#main">본문 바로가기</a>
@@ -51,7 +51,6 @@
   <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></symbol>
 </svg>
 
-<div class="notice" role="note">넵터스랩 홈페이지 제작 샘플이에요. 공간·가격·후기는 모두 가상이에요.</div>
 
 <header class="nav">
   <div class="nav__in">
@@ -96,6 +95,7 @@
     </div>
   </nav>
 </header>
+<div class="x-scrim" id="scrim" aria-hidden="true"></div>
 
 <main id="main" tabindex="-1">
 <!-- HOME -->
@@ -111,7 +111,7 @@
           <a class="btn btn--secondary" href="/pricing/">요금 보기</a>
         </div>
         <ul class="x-trust" aria-label="한눈에 보기">
-          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>성수역 도보 (예시)</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>성수역 도보 5분 (예시)</li>
           <li><svg class="i" aria-hidden="true"><use href="#i-coffee"/></svg>08:00–22:00 바리스타 바</li>
           <li><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>월 단위 계약</li>
         </ul>
@@ -170,7 +170,7 @@
         </div>
       </div>
       <div class="x-panel" id="hpanel-address" role="tabpanel" aria-labelledby="htab-address" tabindex="0" hidden>
-        <div class="x-plans">
+        <div class="x-plans x-plans--two">
           <a class="x-plan" href="/pricing/?plan=virtual"><span class="x-plan__name">비상주 오피스</span><span class="x-plan__desc">사업자 주소와 우편 수령</span><span class="x-plan__price">₩44,000<small> /월</small></span><span class="x-plan__go">자세히 →</span></a>
           <a class="x-plan" href="/space/?to=meeting"><span class="x-plan__name">필요할 때 회의실</span><span class="x-plan__desc">4~20인 회의실·세미나룸</span><span class="x-plan__price">₩20,000<small> /시간</small></span><span class="x-plan__go">회의실 보기 →</span></a>
         </div>
@@ -196,12 +196,14 @@
           </div>
         </div>
       </div>
+      <div class="x-railwrap" id="railWrap">
       <div class="x-rail" id="homeRail" aria-label="공간 목록">
         <a class="x-card" href="/space/?to=lounge"><img src="/assets/img/dk-lounge.jpg" alt="붉은 벽돌 창고 안, 높은 천장 아래 자유석 테이블과 소파가 놓인 오픈 라운지" loading="lazy" /><span class="x-card__b"><span class="x-card__t">오픈 라운지·자유석 <span class="badge">120석</span></span><span class="x-card__d">층고 7m의 탁 트인 창고 라운지</span></span></a>
         <a class="x-card" href="/space/?to=rooms"><img src="/assets/img/dk-office.jpg" alt="책상과 모니터가 갖춰진 유리벽 개인실 내부" loading="lazy" /><span class="x-card__b"><span class="x-card__t">개인실 1~10인 <span class="badge">32실</span></span><span class="x-card__d">책상·의자·모니터 기본 제공</span></span></a>
         <a class="x-card" href="/space/?to=meeting"><img src="/assets/img/dk-meeting.jpg" alt="75인치 디스플레이가 걸린 회의실·세미나룸" loading="lazy" /><span class="x-card__b"><span class="x-card__t">회의실·세미나룸 <span class="badge">4~20인 · 6실</span></span><span class="x-card__d">75인치 디스플레이, 화상회의 카메라</span></span></a>
         <a class="x-card" href="/space/"><img src="/assets/img/dk-pantry.jpg" alt="커피·차가 준비된 팬트리" loading="lazy" /><span class="x-card__b"><span class="x-card__t">팬트리 <span class="badge badge--green">멤버 무료</span></span><span class="x-card__d">커피·차 무제한, 샤워실·라커</span></span></a>
         <a class="x-card" href="/space/"><img src="/assets/img/dk-booth.jpg" alt="문을 닫으면 소리가 차단되는 청록색 1인 방음 폰부스들" loading="lazy" /><span class="x-card__b"><span class="x-card__t">폰부스 <span class="badge badge--green">모든 요금제 무료</span></span><span class="x-card__d">방음 폰부스 4개, 통화·화상회의용</span></span></a>
+      </div>
       </div>
     </div>
   </section>
@@ -239,11 +241,11 @@
       </div>
       <ul class="x-perks" role="list">
         <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-doc"/></svg></span><b>사업자등록 주소 지원</b></li>
-        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-receipt"/></svg></span><b>제휴 세무사 첫 상담 무료</b><span class="badge badge--grey">가상</span></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-receipt"/></svg></span><b>제휴 세무사 첫 상담 무료<span class="badge badge--grey x-tag">가상</span></b></li>
         <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-coffee"/></svg></span><b>무제한 커피·차</b></li>
         <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-drop"/></svg></span><b>샤워실·라커</b></li>
         <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-spark"/></svg></span><b>월간 네트워킹 데이·데모데이</b></li>
-        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-gift"/></svg></span><b>성수 제휴 카페 10% 할인</b><span class="badge badge--grey">가상</span></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-gift"/></svg></span><b>성수 제휴 카페 10% 할인<span class="badge badge--grey x-tag">가상</span></b></li>
       </ul>
     </div>
   </section>
@@ -259,9 +261,9 @@
         <a class="x-more" href="/benefits/?to=events">행사 더 보기 →</a>
       </div>
       <div class="list list--rows">
-        <div class="row"><span class="row__ic row__ic--date row__ic--blue"><small>12월</small>17</span><div><p class="row__t">연말 네트워킹 데이</p><p class="row__d">2026년 12월 17일 (목)</p></div><span class="badge row__tag" data-dday="2026-12-17">12.17</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="연말 네트워킹 데이 신청하기">신청하기</a></div>
-        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>14</span><div><p class="row__t">스타트업 세무 기초 세미나</p><p class="row__d">2027년 1월 14일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-14">1.14</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="스타트업 세무 기초 세미나 신청하기">신청하기</a></div>
-        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>28</span><div><p class="row__t">입주사 데모데이</p><p class="row__d">2027년 1월 28일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-28">1.28</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="입주사 데모데이 신청하기">신청하기</a></div>
+        <div class="row"><span class="row__ic row__ic--date row__ic--blue"><small>12월</small>17</span><div><p class="row__t">연말 네트워킹 데이</p><p class="row__d">2026년 12월 17일 (목)</p></div><span class="badge row__tag" data-dday="2026-12-17">12.17</span><a class="btn btn--sm btn--secondary row__link" href="/tour/?event=year-end-networking" aria-label="연말 네트워킹 데이 신청하기">신청하기</a></div>
+        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>14</span><div><p class="row__t">스타트업 세무 기초 세미나</p><p class="row__d">2027년 1월 14일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-14">1.14</span><a class="btn btn--sm btn--secondary row__link" href="/tour/?event=tax-seminar" aria-label="스타트업 세무 기초 세미나 신청하기">신청하기</a></div>
+        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>28</span><div><p class="row__t">입주사 데모데이</p><p class="row__d">2027년 1월 28일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-28">1.28</span><a class="btn btn--sm btn--secondary row__link" href="/tour/?event=demo-day" aria-label="입주사 데모데이 신청하기">신청하기</a></div>
       </div>
     </div>
   </section>
@@ -329,16 +331,15 @@
     </div>
     <div class="foot__bottom">
       <p>서울 성동구 성수이로 00 도킹빌딩 (가상) · 운영 데스크 평일 09:00–19:00</p>
-      <p>넵터스랩 홈페이지 제작 샘플 — 도킹 워크스페이스는 가상의 공간이며, 주소·가격·후기·연락처는 모두 꾸며낸 예시입니다. 어떤 개인정보도 수집하거나 전송하지 않습니다.</p>
       <p>전화 02-000-0000 <span class="foot__ex">예시</span> · 이메일 hello@docking.example <span class="foot__ex">예시</span></p>
       <p>© 2026 넵터스랩</p>
-      <p class="foot__note">가상의 브랜드로 제작한 웹사이트 컨셉 작업입니다. 연락처·가격은 예시입니다.</p>
+      <p class="foot__note x-disclaim">도킹은 포트폴리오용 가상의 브랜드예요. 가격·연락처는 예시예요.</p>
     </div>
   </div>
 </footer>
 
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="i"><use href="#i-check"/></svg><span id="toastMsg"></span></div>
 
-<script src="/assets/app.js?v=2d97b9df" defer></script>
+<script src="/assets/app.js?v=c90cb039" defer></script>
 </body>
 </html>

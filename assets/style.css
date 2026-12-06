@@ -664,3 +664,32 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
   .x-stat{padding:20px 12px}
   .x-perk{padding:16px}
 }
+
+/* QA round 3 */
+/* 1. 주소만: 2-col centered */
+.x-plans--two{max-width:744px;margin:0 auto}
+@media (min-width:720px){.x-plans.x-plans--two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+/* 4. mega menu: solid panel + scrim */
+.mega{background:#fff;box-shadow:0 24px 48px #0b29352e,0 2px 8px #0b293514}
+.x-scrim{position:fixed;inset:0;z-index:39;background:#0b1b2b73;opacity:0;visibility:hidden;transition:opacity .2s var(--ease),visibility 0s .2s}
+.menu-open .x-scrim{opacity:1;visibility:visible;transition:opacity .2s var(--ease)}
+@media (prefers-reduced-motion:reduce){.x-scrim{transition:none}}
+/* 5. perks: compact tiles */
+.x-perk{flex-direction:row;align-items:center;gap:12px;min-height:0;padding:20px}
+.x-perk__ic{width:40px;height:40px;flex:none}
+.x-perk b{min-width:0}
+.x-tag{display:inline-flex;vertical-align:2px;height:20px;margin-left:6px;padding:0 6px;font-size:12px;font-weight:600;line-height:20px}
+@media (min-width:900px){.x-perk{min-height:0}}
+@media (max-width:480px){.x-perk{padding:16px;gap:10px}.x-perk__ic{width:36px;height:36px}}
+/* 6. rail: end padding + fade */
+.x-railwrap{position:relative}
+.x-rail{scroll-padding-inline:0 20px;padding-inline-end:20px}
+.x-card:last-child{scroll-snap-align:end}
+.x-railwrap::after{content:"";position:absolute;top:0;right:0;bottom:4px;width:56px;pointer-events:none;background:linear-gradient(90deg,#fff0,#fff);opacity:1;transition:opacity .2s var(--ease)}
+.x-railwrap.is-end::after{opacity:0}
+/* 2. event chip on tour */
+.x-from{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.x-from[hidden]{display:none}
+.x-from .badge{height:32px;padding:0 12px;font-size:14px;color:var(--teal);border:1px solid #cddad9}
+/* 7. footer disclaimer */
+.x-disclaim{font-weight:600;color:var(--ink)}
