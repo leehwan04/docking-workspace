@@ -496,3 +496,25 @@ h1,h2,h3,.phead__t,.tstep__q{word-break:keep-all;overflow-wrap:break-word}
 @media (min-width:900px){
   #spaces{grid-template-columns:1fr 1fr}
 }
+
+/* brand mark */
+.x-mark{width:28px;height:28px;flex:none;display:block}
+.x-foot-logo{display:flex;align-items:center;gap:8px;font-size:20px;font-weight:800;color:var(--ink);letter-spacing:-.03em;margin-bottom:20px}
+
+/* event photo */
+.x-event{margin:0 0 20px}
+.x-event img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+
+/* skip link */
+.x-skip{position:absolute;left:12px;top:-100px;z-index:100;background:var(--navy);color:#fff;font-size:15px;font-weight:600;padding:12px 18px;min-height:44px;display:inline-flex;align-items:center}
+.x-skip:focus{top:12px}
+#main:focus{outline:none}
+
+/* keyboard focus ring */
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,summary:focus-visible,[tabindex]:not([tabindex="-1"]):focus-visible{outline:2px solid var(--teal)!important;outline-offset:2px}
+.story--night a:focus-visible,.x-skip:focus-visible{outline-color:var(--accent)!important}
+
+/* scroll reveal (only when JS adds .x-reveal-on) */
+.x-reveal-on .x-reveal{opacity:0;transform:translateY(12px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.x-reveal-on .x-reveal.is-in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.x-reveal-on .x-reveal{opacity:1;transform:none}}

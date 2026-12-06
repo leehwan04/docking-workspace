@@ -382,4 +382,27 @@
   renderPlans();
   calc();
   route();
+
+  /* ---------- skip link ---------- */
+  $(".x-skip").addEventListener("click", function (e) {
+    e.preventDefault();
+    var m = $("#main");
+    m.focus({ preventScroll: true });
+    m.scrollIntoView();
+  });
+
+  /* ---------- scroll reveal ---------- */
+  var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!reduce && "IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
+      });
+    }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
+    $$(".story__in, .figrow, .home-sec, .block, .space, .quote, .choose a").forEach(function (el) {
+      el.classList.add("x-reveal");
+      io.observe(el);
+    });
+    document.documentElement.classList.add("x-reveal-on");
+  }
 })();
