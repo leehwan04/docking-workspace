@@ -3,7 +3,7 @@
 > 가상의 브랜드로 제작한 웹사이트 컨셉 작업입니다. 연락처·가격·행사는 모두 예시입니다.
 > 넵터스랩 홈페이지 제작 샘플.
 
-**Live:** https://docking-workspace.stave-hello.workers.dev/
+**Live:** https://docking-workspace.pages.dev/
 
 ## 개요
 성수동 붉은 벽돌 창고를 고친 가상의 코워킹 스페이스 '도킹'의 브랜드 사이트입니다.
@@ -27,7 +27,7 @@
 - **반응형**: 모바일 우선, 600/720/900/1040px 브레이크포인트, 모바일 하단 고정 CTA
 - **접근성**: 이미지 대체 텍스트, 버튼 레이블, 44px 이상 터치 영역, 히어로 텍스트 대비 보정
 - **캐시 전략**: CSS/JS 해시 버전(`?v=`)으로 배포 즉시 반영, HTML은 `no-cache`
-- **배포**: Cloudflare Workers (정적 파일 서빙, 트레일링 슬래시 301, 404 처리), 검색엔진 비노출(`robots.txt`)
+- **배포**: GitHub → Cloudflare Pages 자동 배포 (main 푸시 시), 404 처리, 검색엔진 비노출(`robots.txt`)
 
 ## 디자인
 - 팔레트: ink `#182333` · teal `#08695f` · navy `#14182b` · paper `#f2f6f6` · accent `#a5ece2`
