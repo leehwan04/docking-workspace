@@ -326,6 +326,63 @@
     $("#doneTitle").focus({ preventScroll: true });
   });
 
+  /* ---------- home ---------- */
+  var homeReduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var homeTabs = $$("#homeTabs [role=tab]");
+  function selectTab(t, focus) {
+    homeTabs.forEach(function (b) {
+      var on = b === t;
+      b.setAttribute("aria-selected", String(on));
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById(b.getAttribute("aria-controls")).hidden = !on;
+    });
+    if (focus) t.focus();
+  }
+  $("#homeTabs").addEventListener("click", function (e) {
+    var b = e.target.closest("[role=tab]");
+    if (b) selectTab(b);
+  });
+  $("#homeTabs").addEventListener("keydown", function (e) {
+    var i = homeTabs.indexOf(document.activeElement);
+    if (i < 0) return;
+    var n = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? homeTabs.length - 1 : null;
+    if (n === null) return;
+    e.preventDefault();
+    selectTab(homeTabs[(n + homeTabs.length) % homeTabs.length], true);
+  });
+
+  var rail = $("#homeRail"), railPrev = $("#railPrev"), railNext = $("#railNext");
+  function railBtns() {
+    var max = rail.scrollWidth - rail.clientWidth - 2;
+    railPrev.disabled = rail.scrollLeft <= 2;
+    railNext.disabled = rail.scrollLeft >= max;
+  }
+  function railStep(d) {
+    var c = rail.querySelector(".x-card");
+    var w = c ? c.getBoundingClientRect().width + 16 : rail.clientWidth;
+    rail.scrollBy({ left: d * w, behavior: homeReduce ? "auto" : "smooth" });
+  }
+  railPrev.addEventListener("click", function () { railStep(-1); });
+  railNext.addEventListener("click", function () { railStep(1); });
+  rail.addEventListener("scroll", railBtns, { passive: true });
+
+  var homeBar = $("#homeBar"), homeHero = $("#homeHero"), homeFinal = $("#homeFinal");
+  var onHome = false, barTick = false;
+  function updBar() {
+    barTick = false;
+    if (!onHome) { homeBar.classList.remove("is-show"); return; }
+    var show = homeHero.getBoundingClientRect().bottom < 0 && homeFinal.getBoundingClientRect().top > window.innerHeight - 40;
+    homeBar.classList.toggle("is-show", show);
+  }
+  window.addEventListener("scroll", function () { if (!barTick) { barTick = true; requestAnimationFrame(updBar); } }, { passive: true });
+  window.addEventListener("resize", function () { updBar(); railBtns(); });
+  function homeRoute(on) {
+    onHome = on;
+    document.documentElement.classList.toggle("x-on-home", on);
+    if (on) { renderDday(); requestAnimationFrame(railBtns); }
+    updBar();
+  }
+
   /* ---------- router ---------- */
   var pages = $$(".page");
   var routes = pages.map(function (p) { return p.dataset.route; });
@@ -359,6 +416,7 @@
     }
     if (r.path === "/tour") resetTour(plan);
     if (r.path === "/benefits") renderDday();
+    homeRoute(r.path === "/");
     $("#ctaBar").hidden = r.path !== "/pricing";
     window.scrollTo(0, 0);
 
@@ -399,7 +457,7 @@
         if (en.isIntersecting) { en.target.classList.add("is-in"); io.unobserve(en.target); }
       });
     }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
-    $$(".story__in, .figrow, .home-sec, .block, .space, .quote, .choose a").forEach(function (el) {
+    $$(".x-rv, .block, .space, .choose a").forEach(function (el) {
       el.classList.add("x-reveal");
       io.observe(el);
     });

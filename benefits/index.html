@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://docking-workspace.pages.dev/assets/img/dk-hero.jpg" />
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2308695f'/%3E%3Cpath d='M10 7v12h4.5a6 6 0 0 0 0-12z' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linejoin='round'/%3E%3Cpath d='M7 24.5h18' stroke='%23a5ece2' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
-<link rel="stylesheet" href="/assets/style.css?v=fee82fac" />
+<link rel="stylesheet" href="/assets/style.css?v=2d97b9df" />
 </head>
 <body>
 <a class="x-skip" href="#main">본문 바로가기</a>
@@ -99,7 +99,203 @@
 
 <main id="main" tabindex="-1">
 <!-- HOME -->
+<section class="page" id="home" data-route="/" data-title="도킹 워크스페이스 성수">
+  <!-- 1. hero -->
+  <section class="x-hero" id="homeHero" aria-labelledby="homeTitle">
+    <div class="x-in">
+      <div>
+        <h1 class="x-h1" id="homeTitle">일이 정박하는 곳,<br />도킹</h1>
+        <p class="x-hero__sub">성수동 붉은 벽돌 창고를 고친 워크스페이스예요. 책상 하나로 시작해서 사무실로 커가요.</p>
+        <div class="x-hero__cta">
+          <a class="btn" href="/tour/">무료 투어 예약하기</a>
+          <a class="btn btn--secondary" href="/pricing/">요금 보기</a>
+        </div>
+        <ul class="x-trust" aria-label="한눈에 보기">
+          <li><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg>성수역 도보 (예시)</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-coffee"/></svg>08:00–22:00 바리스타 바</li>
+          <li><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg>월 단위 계약</li>
+        </ul>
+      </div>
+      <div class="x-hero__media">
+        <img src="/assets/img/dk-hero.jpg" alt="붉은 벽돌 벽과 높은 천장 아래 긴 책상이 놓인 도킹 성수 코워킹 라운지" />
+        <a class="x-float" href="/pricing/?plan=free" aria-label="첫 달 자유석 50% 할인, 250,000원에서 125,000원, 예시. 요금제에서 보기">
+          <span class="x-float__ic" aria-hidden="true"><svg class="i"><use href="#i-gift"/></svg></span>
+          <span><span class="x-float__t">첫 달 자유석 50%</span><span class="x-float__p"><s>₩250,000</s> → <strong>₩125,000</strong> (예시)</span></span>
+          <span class="x-float__go" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </section>
 
+  <!-- 2. key numbers -->
+  <section class="x-sec" aria-label="숫자로 보는 도킹">
+    <div class="x-in x-rv">
+      <div class="x-stats">
+        <div class="x-stat"><b>120<small>석</small></b><span><strong>오픈 라운지</strong></span></div>
+        <div class="x-stat"><b>32<small>실</small></b><span><strong>개인실</strong> · 1~10인</span></div>
+        <div class="x-stat"><b>6<small>실</small></b><span><strong>회의실</strong> · 4~20인</span></div>
+        <div class="x-stat"><b>7<small>m</small></b><span><strong>층고</strong></span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. plans -->
+  <section class="x-sec" aria-labelledby="homePlansT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">요금제</p>
+          <h2 class="x-h2" id="homePlansT">어떤 자리가 필요하세요?</h2>
+          <p class="x-sub">혼자 시작해도, 팀이 커져도 같은 건물 안에서 옮겨 가요.</p>
+        </div>
+        <a class="x-more" href="/pricing/">요금 전체 보기 →</a>
+      </div>
+      <div class="seg x-tabs" id="homeTabs" role="tablist" aria-label="자리 종류">
+        <button type="button" role="tab" id="htab-solo" aria-controls="hpanel-solo" aria-selected="true" tabindex="0">혼자</button>
+        <button type="button" role="tab" id="htab-team" aria-controls="hpanel-team" aria-selected="false" tabindex="-1">팀</button>
+        <button type="button" role="tab" id="htab-address" aria-controls="hpanel-address" aria-selected="false" tabindex="-1">주소만</button>
+      </div>
+      <div class="x-panel" id="hpanel-solo" role="tabpanel" aria-labelledby="htab-solo" tabindex="0">
+        <div class="x-plans">
+          <a class="x-plan" href="/pricing/?plan=day"><span class="x-plan__name">일일권</span><span class="x-plan__desc">필요한 날만 라운지 이용</span><span class="x-plan__price">₩15,000<small> /일 · 1인</small></span><span class="x-plan__go">자세히 →</span></a>
+          <a class="x-plan" href="/pricing/?plan=free"><span class="x-plan__name">자유석 <span class="badge">첫 달 50%</span></span><span class="x-plan__desc">라운지 어디든 매일</span><span class="x-plan__price">₩250,000<small> /월 · 1인</small></span><span class="x-plan__go">자세히 →</span></a>
+          <a class="x-plan" href="/pricing/?plan=fixed"><span class="x-plan__name">고정석 <span class="badge badge--grey">가장 많이 골라요</span></span><span class="x-plan__desc">2F 나만의 책상과 수납장</span><span class="x-plan__price">₩350,000<small> /월 · 1인</small></span><span class="x-plan__go">자세히 →</span></a>
+        </div>
+      </div>
+      <div class="x-panel" id="hpanel-team" role="tabpanel" aria-labelledby="htab-team" tabindex="0" hidden>
+        <div class="x-plans">
+          <a class="x-plan" href="/pricing/?plan=room1"><span class="x-plan__name">1인실</span><span class="x-plan__desc">문 닫히는 나만의 방</span><span class="x-plan__price">₩550,000<small> /월</small></span><span class="x-plan__go">자세히 →</span></a>
+          <a class="x-plan" href="/pricing/?plan=room4"><span class="x-plan__name">4인실</span><span class="x-plan__desc">작은 팀의 첫 사무실</span><span class="x-plan__price">₩1,600,000<small> /월</small></span><span class="x-plan__go">자세히 →</span></a>
+          <a class="x-plan" href="/pricing/?plan=room10"><span class="x-plan__name">10인실</span><span class="x-plan__desc">회의 테이블까지 들어가요</span><span class="x-plan__price">₩3,800,000<small> /월</small></span><span class="x-plan__go">자세히 →</span></a>
+        </div>
+      </div>
+      <div class="x-panel" id="hpanel-address" role="tabpanel" aria-labelledby="htab-address" tabindex="0" hidden>
+        <div class="x-plans">
+          <a class="x-plan" href="/pricing/?plan=virtual"><span class="x-plan__name">비상주 오피스</span><span class="x-plan__desc">사업자 주소와 우편 수령</span><span class="x-plan__price">₩44,000<small> /월</small></span><span class="x-plan__go">자세히 →</span></a>
+          <a class="x-plan" href="/space/?to=meeting"><span class="x-plan__name">필요할 때 회의실</span><span class="x-plan__desc">4~20인 회의실·세미나룸</span><span class="x-plan__price">₩20,000<small> /시간</small></span><span class="x-plan__go">회의실 보기 →</span></a>
+        </div>
+      </div>
+      <p class="x-note">VAT 별도 · 예시 가격</p>
+    </div>
+  </section>
+
+  <!-- 4. spaces -->
+  <section class="x-sec" aria-labelledby="homeSpaceT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">공간</p>
+          <h2 class="x-h2" id="homeSpaceT">책상 하나에서 사무실까지</h2>
+          <p class="x-sub">라운지부터 루프탑까지, 다섯 층을 하나씩 보여드릴게요.</p>
+        </div>
+        <div class="x-head__side">
+          <a class="x-more" href="/space/">공간 전체 보기 →</a>
+          <div class="x-arrows">
+            <button type="button" class="x-prev" id="railPrev" aria-label="이전 공간" aria-controls="homeRail"><svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></button>
+            <button type="button" id="railNext" aria-label="다음 공간" aria-controls="homeRail"><svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></button>
+          </div>
+        </div>
+      </div>
+      <div class="x-rail" id="homeRail" aria-label="공간 목록">
+        <a class="x-card" href="/space/?to=lounge"><img src="/assets/img/dk-lounge.jpg" alt="붉은 벽돌 창고 안, 높은 천장 아래 자유석 테이블과 소파가 놓인 오픈 라운지" loading="lazy" /><span class="x-card__b"><span class="x-card__t">오픈 라운지·자유석 <span class="badge">120석</span></span><span class="x-card__d">층고 7m의 탁 트인 창고 라운지</span></span></a>
+        <a class="x-card" href="/space/?to=rooms"><img src="/assets/img/dk-office.jpg" alt="책상과 모니터가 갖춰진 유리벽 개인실 내부" loading="lazy" /><span class="x-card__b"><span class="x-card__t">개인실 1~10인 <span class="badge">32실</span></span><span class="x-card__d">책상·의자·모니터 기본 제공</span></span></a>
+        <a class="x-card" href="/space/?to=meeting"><img src="/assets/img/dk-meeting.jpg" alt="75인치 디스플레이가 걸린 회의실·세미나룸" loading="lazy" /><span class="x-card__b"><span class="x-card__t">회의실·세미나룸 <span class="badge">4~20인 · 6실</span></span><span class="x-card__d">75인치 디스플레이, 화상회의 카메라</span></span></a>
+        <a class="x-card" href="/space/"><img src="/assets/img/dk-pantry.jpg" alt="커피·차가 준비된 팬트리" loading="lazy" /><span class="x-card__b"><span class="x-card__t">팬트리 <span class="badge badge--green">멤버 무료</span></span><span class="x-card__d">커피·차 무제한, 샤워실·라커</span></span></a>
+        <a class="x-card" href="/space/"><img src="/assets/img/dk-booth.jpg" alt="문을 닫으면 소리가 차단되는 청록색 1인 방음 폰부스들" loading="lazy" /><span class="x-card__b"><span class="x-card__t">폰부스 <span class="badge badge--green">모든 요금제 무료</span></span><span class="x-card__d">방음 폰부스 4개, 통화·화상회의용</span></span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. a day -->
+  <section class="x-sec" aria-labelledby="homeDayT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">하루 흐름</p>
+          <h2 class="x-h2" id="homeDayT">아침 커피부터 저녁 네트워킹까지</h2>
+        </div>
+      </div>
+      <div class="x-day">
+        <img class="x-day__img" src="/assets/img/dk-event.jpg" alt="저녁 조명 아래 입주사 멤버들이 모여 이야기를 나누는 네트워킹 행사" loading="lazy" />
+        <ol class="x-steps">
+          <li><p class="x-steps__when">08:00</p><p class="x-steps__t">바리스타 바 오픈</p><p class="x-steps__d">22:00까지, 커피·차 무제한</p></li>
+          <li><p class="x-steps__when">낮</p><p class="x-steps__t">집중 업무·폰부스 통화</p><p class="x-steps__d">방음 폰부스 4개, 모든 요금제 무료</p></li>
+          <li><p class="x-steps__when">오후</p><p class="x-steps__t">회의실</p><p class="x-steps__d">멤버는 매월 4시간 크레딧</p></li>
+          <li><p class="x-steps__when">저녁</p><p class="x-steps__t">네트워킹 데이</p><p class="x-steps__d">매월, 입주사끼리 만나요</p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. perks -->
+  <section class="x-sec" aria-labelledby="homePerksT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">혜택</p>
+          <h2 class="x-h2" id="homePerksT">일 말고 신경 쓸 건 저희가 챙겨요</h2>
+        </div>
+        <a class="x-more" href="/benefits/">혜택 전체 보기 →</a>
+      </div>
+      <ul class="x-perks" role="list">
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-doc"/></svg></span><b>사업자등록 주소 지원</b></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-receipt"/></svg></span><b>제휴 세무사 첫 상담 무료</b><span class="badge badge--grey">가상</span></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-coffee"/></svg></span><b>무제한 커피·차</b></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-drop"/></svg></span><b>샤워실·라커</b></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-spark"/></svg></span><b>월간 네트워킹 데이·데모데이</b></li>
+        <li class="x-perk"><span class="x-perk__ic" aria-hidden="true"><svg class="i"><use href="#i-gift"/></svg></span><b>성수 제휴 카페 10% 할인</b><span class="badge badge--grey">가상</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 7. events -->
+  <section class="x-sec" aria-labelledby="homeEventsT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">행사</p>
+          <h2 class="x-h2" id="homeEventsT">다가오는 행사</h2>
+        </div>
+        <a class="x-more" href="/benefits/?to=events">행사 더 보기 →</a>
+      </div>
+      <div class="list list--rows">
+        <div class="row"><span class="row__ic row__ic--date row__ic--blue"><small>12월</small>17</span><div><p class="row__t">연말 네트워킹 데이</p><p class="row__d">2026년 12월 17일 (목)</p></div><span class="badge row__tag" data-dday="2026-12-17">12.17</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="연말 네트워킹 데이 신청하기">신청하기</a></div>
+        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>14</span><div><p class="row__t">스타트업 세무 기초 세미나</p><p class="row__d">2027년 1월 14일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-14">1.14</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="스타트업 세무 기초 세미나 신청하기">신청하기</a></div>
+        <div class="row"><span class="row__ic row__ic--date"><small>1월</small>28</span><div><p class="row__t">입주사 데모데이</p><p class="row__d">2027년 1월 28일 (목)</p></div><span class="badge row__tag" data-dday="2027-01-28">1.28</span><a class="btn btn--sm btn--secondary row__link" href="/tour/" aria-label="입주사 데모데이 신청하기">신청하기</a></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. faq -->
+  <section class="x-sec" aria-labelledby="homeFaqT">
+    <div class="x-in x-rv">
+      <div class="x-head">
+        <div>
+          <p class="x-eyebrow">자주 묻는 질문</p>
+          <h2 class="x-h2" id="homeFaqT">입주 전에 많이 물어봐요</h2>
+        </div>
+        <a class="x-more" href="/help/?to=faq">더 보기 →</a>
+      </div>
+      <div class="faq x-narrow">
+        <details><summary>단기(1개월)도 되나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">네, 월 단위 계약이에요.</p></details>
+        <details><summary>사업자등록 주소로 쓸 수 있나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">비상주·개인실 모두 가능해요.</p></details>
+        <details><summary>투어는 어떻게 하나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">무료이고 20분이면 충분해요. 여섯 단계로 신청하고, 일요일은 쉬어요.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. final -->
+  <section class="x-final" id="homeFinal" aria-labelledby="homeFinalT">
+    <div class="x-in">
+      <h2 id="homeFinalT">사진보다 직접 보는 게 빨라요</h2>
+      <p>20분이면 충분해요.</p>
+      <a class="btn x-btn-light" href="/tour/">투어 예약하기</a>
+    </div>
+  </section>
+
+  <!-- 10. mobile bar -->
+  <div class="x-mbar" id="homeBar"><a class="btn" href="/tour/">무료 투어 예약하기</a></div>
+</section>
 
 <!-- SPACE -->
 
@@ -183,6 +379,6 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"><svg class="i"><use href="#i-check"/></svg><span id="toastMsg"></span></div>
 
-<script src="/assets/app.js?v=fee82fac" defer></script>
+<script src="/assets/app.js?v=2d97b9df" defer></script>
 </body>
 </html>
