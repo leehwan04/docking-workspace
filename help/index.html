@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="robots" content="noindex,nofollow" />
+<title>고객센터 · 도킹</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable.min.css" />
+<link rel="stylesheet" href="/assets/style.css?v=999d5d2c" />
+</head>
+<body>
+<svg width="0" height="0" class="sr-only" aria-hidden="true">
+  <symbol id="i-anchor" viewBox="0 0 24 24"><circle cx="12" cy="5" r="2.5"/><path d="M12 7.5V21M5 13a7 7 0 0 0 14 0M8 11h8"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+  <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0M16 4.5a3.5 3.5 0 0 1 0 7M18 14a6 6 0 0 1 3.5 6"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="5" rx="1.5"/><path d="M5 13v8h14v-8M12 8v13M12 8S10.5 3 8 3.5 7 8 12 8zM12 8s1.5-5 4-4.5S17 8 12 8z"/></symbol>
+  <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M5 11V8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v3"/><path d="M3 13a2 2 0 0 1 4 0v2h10v-2a2 2 0 0 1 4 0v5H3z"/><path d="M5 18v2M19 18v2"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+  <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M2 9a15 15 0 0 1 20 0M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0"/><circle cx="12" cy="19.5" r="1"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V3h10v6"/><rect x="3" y="9" width="18" height="8" rx="2"/><path d="M7 14h10v7H7z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7.5L12 3l9 4.5v9L12 21l-9-4.5z"/><path d="M3 7.5l9 4.5 9-4.5M12 12v9"/></symbol>
+  <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M4 9h13v5a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17M8 3v3M12 3v3"/></symbol>
+  <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></symbol>
+  <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></symbol>
+  <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14"/><circle cx="12" cy="17.2" r=".6"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16V11l2-5h10l2 5v5M3 11h18v6H3z"/><circle cx="7.5" cy="14" r=".8"/><circle cx="16.5" cy="14" r=".8"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+  <symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+  <symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4.5 4.5 0 0 1-.6-9A6 6 0 0 1 18 9.5a4.3 4.3 0 0 1-.5 8.5z"/></symbol>
+  <symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="4"/><path d="M5 11h14M8 21l2-4M16 21l-2-4"/><circle cx="9" cy="14" r=".6"/><circle cx="15" cy="14" r=".6"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+  <symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v16M16 9h2a2 2 0 0 1 2 2v10M3 21h18M8 7h4M8 11h4M8 15h4"/></symbol>
+</svg>
+
+<div class="notice" role="note">넵터스랩 홈페이지 제작 샘플이에요. 공간·가격·후기는 모두 가상이에요.</div>
+
+<header class="nav">
+  <div class="nav__in">
+    <a class="logo" href="/" aria-label="도킹 홈"><span class="logo__mark"><svg class="i"><use href="#i-anchor"/></svg></span>도킹</a>
+    <nav class="nav__links" aria-label="주요 메뉴">
+      <a href="/" data-link="/">홈</a>
+      <a href="/space/" data-link="/space">공간</a>
+      <a href="/pricing/" data-link="/pricing">요금제</a>
+      <a href="/benefits/" data-link="/benefits">혜택</a>
+      <a href="/tour/" data-link="/tour">투어 예약</a>
+      <a href="/help/" data-link="/help">고객센터</a>
+    </nav>
+    <a class="btn btn--sm" href="/tour/">투어 예약</a>
+    <button class="menu-btn" id="menuOpen" aria-label="전체 메뉴 열기" aria-expanded="false" aria-controls="sheet"><span class="menu-btn__bar"></span><span class="menu-btn__bar"></span></button>
+  </div>
+  <nav class="mega" id="sheet" aria-label="전체 메뉴">
+    <div class="mega__in">
+      <div class="mega__col">
+        <a class="mega__title" href="/" data-link="/">홈</a>
+        <ul><li><a href="/pricing/?plan=free">이벤트</a></li><li><a href="/space/">공간 이야기</a></li></ul>
+      </div>
+      <div class="mega__col">
+        <a class="mega__title" href="/space/" data-link="/space">공간</a>
+        <ul><li><a href="/space/?to=lounge">라운지</a></li><li><a href="/space/?to=rooms">개인실</a></li><li><a href="/space/?to=meeting">회의실</a></li></ul>
+      </div>
+      <div class="mega__col">
+        <a class="mega__title" href="/pricing/" data-link="/pricing">요금제</a>
+        <ul><li><a href="/pricing/?plan=solo">혼자</a></li><li><a href="/pricing/?plan=team">팀</a></li><li><a href="/pricing/?plan=address">주소만</a></li></ul>
+      </div>
+      <div class="mega__col">
+        <a class="mega__title" href="/benefits/" data-link="/benefits">혜택</a>
+        <ul><li><a href="/benefits/">입주 혜택</a></li><li><a href="/benefits/?to=events">행사</a></li></ul>
+      </div>
+      <div class="mega__col">
+        <a class="mega__title" href="/tour/" data-link="/tour">투어 예약</a>
+        <ul><li><a href="/tour/?plan=fixed">고정석 둘러보기</a></li><li><a href="/tour/?plan=room4">팀 사무실 둘러보기</a></li></ul>
+      </div>
+      <div class="mega__col">
+        <a class="mega__title" href="/help/" data-link="/help">고객센터</a>
+        <ul><li><a href="/help/?to=faq">자주 묻는 질문</a></li><li><a href="/help/?to=directions">오시는 길</a></li></ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+<!-- HOME -->
+
+
+<!-- SPACE -->
+
+
+<!-- PRICING -->
+
+
+<!-- BENEFITS -->
+
+
+<!-- TOUR -->
+
+
+<!-- HELP -->
+<section class="page is-active" data-route="/help" data-title="고객센터 · 도킹">
+  <header class="phead"><div class="phead__in">
+    <p class="phead__label">고객센터</p>
+    <h1 class="phead__t">고객센터</h1>
+    <p class="phead__intro">자주 묻는 질문부터 확인해 보세요.</p>
+  </div></header>
+  <div class="wrap--narrow">
+    <div class="block" id="faq" data-anchor>
+      <h2 class="h2">자주 묻는 질문</h2>
+      <div class="faq">
+        <details><summary>단기(1개월)도 되나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">네, 월 단위 계약이에요.</p></details>
+        <details><summary>사업자등록 주소로 쓸 수 있나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">비상주·개인실 모두 가능해요.</p></details>
+        <details><summary>반려동물과 함께 와도 되나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">라운지는 어렵고, 개인실은 상담 후 가능해요.</p></details>
+        <details><summary>주차는요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">건물 지하 주차장 월 정기권 ₩150,000(예시)이에요.</p></details>
+        <details><summary>해지는 어떻게 하나요?<svg class="i" aria-hidden="true"><use href="#i-chev"/></svg></summary><p class="faq__a">다음 달 1일 기준 2주 전까지 알려주시면 돼요.</p></details>
+      </div>
+    </div>
+
+    <div class="block" id="directions" data-anchor>
+      <h2 class="h2">오시는 길</h2>
+      <div class="map">
+        <svg viewBox="0 0 400 240" role="img" aria-label="가상 지도: 성수역 3번 출구에서 성수이로를 따라 도보 4분 거리의 도킹빌딩">
+          <rect class="map__block" x="0" y="48" width="138" height="70" rx="8"/>
+          <rect class="map__block" x="162" y="48" width="126" height="70" rx="8"/>
+          <rect class="map__block" x="312" y="48" width="88" height="70" rx="8"/>
+          <rect class="map__block" x="0" y="142" width="138" height="98" rx="8"/>
+          <rect class="map__block" x="162" y="142" width="126" height="98" rx="8"/>
+          <rect class="map__park" x="312" y="142" width="88" height="98" rx="8"/>
+          <path class="map__road map__road--main" d="M-10 130H410"/>
+          <path class="map__road" d="M150 -10V250M300 -10V250"/>
+          <path class="map__rail" d="M0 36H400"/>
+          <path class="map__walk" d="M150 48V130H226V160"/>
+          <circle class="map__stn" cx="150" cy="36" r="9"/>
+          <text class="map__txt" x="166" y="28">성수역 3번 출구</text>
+          <text class="map__txt" x="160" y="96">도보 4분</text>
+          <text class="map__txt" x="312" y="135">성수이로</text>
+          <path class="map__pin" d="M226 196s-14-15-14-25a14 14 0 0 1 28 0c0 10-14 25-14 25z"/>
+          <circle class="map__dot" cx="226" cy="171" r="5"/>
+          <text class="map__txt map__txt--strong" x="182" y="222">도킹빌딩</text>
+        </svg>
+        <span class="badge badge--grey">가상 지도</span>
+      </div>
+      <div class="list list--rows">
+        <div class="row"><span class="row__ic row__ic--blue"><svg class="i"><use href="#i-pin"/></svg></span><div><p class="row__t">서울 성동구 성수이로 00 도킹빌딩</p><p class="row__d">가상 주소</p></div></div>
+        <div class="row"><span class="row__ic"><svg class="i"><use href="#i-train"/></svg></span><div><p class="row__t">성수역 3번 출구 도보 4분</p></div></div>
+        <div class="row"><span class="row__ic"><svg class="i"><use href="#i-clock"/></svg></span><div><p class="row__t">운영 데스크</p><p class="row__d">평일 09:00–19:00</p></div></div>
+        <div class="row"><span class="row__ic"><svg class="i"><use href="#i-key"/></svg></span><div><p class="row__t">멤버 출입</p><p class="row__d">24시간</p></div></div>
+      </div>
+    </div>
+
+    <div class="block">
+      <h2 class="h2">문의</h2>
+      <div class="list list--rows">
+        <div class="row"><span class="row__ic row__ic--blue"><svg class="i"><use href="#i-phone"/></svg></span><div><p class="row__t">전화</p><p class="row__d">02-000-0000 <span class="foot__ex">예시</span></p></div><button type="button" class="btn btn--sm btn--secondary row__btn" data-copy="02-000-0000" aria-label="전화번호 복사">복사</button></div>
+        <div class="row"><span class="row__ic row__ic--blue"><svg class="i"><use href="#i-mail"/></svg></span><div><p class="row__t">이메일</p><p class="row__d">hello@docking.example <span class="foot__ex">예시</span></p></div><button type="button" class="btn btn--sm btn--secondary row__btn" data-copy="hello@docking.example" aria-label="이메일 주소 복사">복사</button></div>
+      </div>
+    </div>
+
+    <div class="block final">
+      <h2 class="title">궁금한 건 투어 때<br />직접 물어보세요</h2>
+      <a class="btn" href="/tour/">무료 투어 예약하기</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot__in">
+    <div class="foot__grid">
+      <div>
+        <p class="foot__tag">일이 정박하는 곳.</p>
+        <p class="foot__desc">성수동 붉은 벽돌 창고를 고친 워크스페이스, 도킹.</p>
+      </div>
+      <nav class="foot__cols" aria-label="하단 메뉴">
+        <div><p class="foot__h">공간</p><ul><li><a href="/space/">공간 둘러보기</a></li><li><a href="/benefits/">혜택</a></li></ul></div>
+        <div><p class="foot__h">요금</p><ul><li><a href="/pricing/">요금제</a></li><li><a href="/tour/">투어 예약</a></li></ul></div>
+        <div><p class="foot__h">고객</p><ul><li><a href="/help/">고객센터</a></li><li><a href="/help/?to=directions">오시는 길</a></li></ul></div>
+      </nav>
+    </div>
+    <div class="foot__bottom">
+      <p>서울 성동구 성수이로 00 도킹빌딩 (가상) · 운영 데스크 평일 09:00–19:00</p>
+      <p>넵터스랩 홈페이지 제작 샘플 — 도킹 워크스페이스는 가상의 공간이며, 주소·가격·후기·연락처는 모두 꾸며낸 예시입니다. 어떤 개인정보도 수집하거나 전송하지 않습니다.</p>
+      <p>전화 02-000-0000 <span class="foot__ex">예시</span> · 이메일 hello@docking.example <span class="foot__ex">예시</span></p>
+      <p>© 2026 넵터스랩</p>
+      <p class="foot__note">가상의 브랜드로 제작한 웹사이트 컨셉 작업입니다. 연락처·가격은 예시입니다.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><svg class="i"><use href="#i-check"/></svg><span id="toastMsg"></span></div>
+
+<script src="/assets/app.js?v=999d5d2c" defer></script>
+</body>
+</html>
